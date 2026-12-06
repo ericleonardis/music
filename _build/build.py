@@ -93,7 +93,7 @@ strip = "".join(f'''
           </a>''' for s in flyers)
 
 def fb(u):
-    return (f'<a class="btn white" href="{e(u["facebook"])}" target="_blank" rel="noopener">Facebook event &#8599;</a>'
+    return (f'<a class="btn" href="{e(u["facebook"])}" target="_blank" rel="noopener">Facebook event &#8599;</a>'
             if u.get("facebook") else "")
 
 upcoming = "".join(f'''
@@ -183,7 +183,7 @@ page = f'''<!DOCTYPE html>
       <div class="res">
         <figure class="card res-photo"><img src="images/eric-hmf.jpg" alt="Eric Leonardis at House Music Fridays" loading="lazy"></figure>
         <div class="card cream res-info">
-          <img class="res-logo" src="images/brand/hmf-logo.png" alt="House Music Fridays">
+          <div class="res-logos"><img src="images/brand/hmf-logo.png" alt="House Music Fridays" class="hmf"><img src="images/brand/ac-lounge-logo.png" alt="The Air Conditioned Lounge" class="acl"></div>
           <p class="meta">Resident DJ · Air Conditioned Lounge, San Diego</p>
           <p>Eric is a resident at House Music Fridays, San Diego&#39;s weekly home for house music since 2015, hosted by founder Matthew Brian at Air Conditioned Lounge on 30th Street in North Park. The night has brought guests like Stacy Kidd, DJ Heather, Jesse Saunders, Gene Hunt, and Colette.</p>
           <a class="btn" href="{HMF}" target="_blank" rel="noopener">HMF website &#8599;</a>
@@ -200,8 +200,8 @@ page = f'''<!DOCTYPE html>
     <section class="sec" id="mixes">
       <div class="sec-head"><h2>Mixes</h2><a class="meta" href="https://soundcloud.com/eric-leonardis/sets/mixes" target="_blank" rel="noopener">All on SoundCloud &#8599;</a></div>
       <div class="card lavender mix">
-        <iframe title="Eric Leonardis mixes on SoundCloud" height="400" scrolling="no" frameborder="no" allow="autoplay" loading="lazy"
-          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23c294df&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true"></iframe>
+        <iframe title="Eric Leonardis mixes on SoundCloud" height="460" scrolling="no" frameborder="no" allow="autoplay" loading="lazy"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23c294df&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
       </div>
     </section>
 
