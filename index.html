@@ -11,390 +11,492 @@
   <meta property="og:url" content="https://ericleonardis.github.io/music/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Eric Leonardis | DJ and Producer">
-  <meta name="twitter:description" content="DJ and producer based in San Diego, blending deep, soulful house with acid. Resident at House Music Fridays, Air Conditioned Lounge.">
-  <meta name="twitter:image" content="https://ericleonardis.github.io/music/images/eric-dj.jpg">
+  <meta name="theme-color" content="#0f0e0c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="css/main.css">
-  <style>
-    .music-hero { display:flex; gap:32px; align-items:center; }
-    .music-hero-img { width:300px; height:300px; object-fit:cover; border-radius:8px; flex-shrink:0; }
-    @media (max-width: 768px) {
-      .music-hero { flex-direction:column; align-items:flex-start; gap:20px; }
-      .music-hero-img { width:100%; height:auto; aspect-ratio:1/1; }
-    }
-    .release-list { display:grid; gap:0; }
-    .release { display:flex; gap:20px; align-items:flex-start; padding:18px 0; border-bottom:1px solid #f0f0f0; }
-    .release img { width:96px; height:96px; object-fit:cover; border-radius:4px; flex-shrink:0; }
-    .release-title { font-size:17px; font-weight:500; }
-    .release-meta { font-size:14px; color:#666; margin-top:2px; }
-    .release-desc { font-size:14px; color:#444; margin-top:4px; }
-    .store-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
-    .store-btn { font-size:12px; font-weight:600; padding:5px 12px; border-radius:4px; letter-spacing:0.4px; text-decoration:none; }
-    .store-btn:hover { opacity:0.85; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+  <div class="grain" aria-hidden="true"></div>
 
-  <nav>
-    <a class="nav-logo" href="./">Eric Leonardis</a>
-    <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-    <ul class="nav-links">
-      <li><a href="#residency">Residency</a></li>
-      <li><a href="#releases">Releases</a></li>
-      <li><a href="#mixes">Mixes</a></li>
-      <li><a href="#shows">Shows</a></li>
-      <li><a href="https://ericleonardis.github.io/">Science</a></li>
+  <header class="nav">
+    <a class="nav-mark" href="#top">Eric Leonardis</a>
+    <nav>
+      <a href="#residency">Residency</a>
+      <a href="#releases">Releases</a>
+      <a href="#mixes">Mixes</a>
+      <a href="#shows">Shows</a>
+      <a href="https://ericleonardis.github.io/">Science</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="mono kicker">DJ &nbsp;/&nbsp; Producer &nbsp;/&nbsp; San Diego</p>
+        <h1 class="hero-name">Eric<br><em>Leonardis</em></h1>
+        <p class="hero-line">Deep, soulful house with mind bending acid energy.</p>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/eric-dj.jpg" alt="Eric Leonardis behind the decks on a rooftop in San Diego">
+      </figure>
+    </section>
+
+    <ul class="profiles mono">
+      <li><a class="tlink" href="https://ra.co/dj/ericleonardis" target="_blank" rel="noopener">Resident Advisor<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://soundcloud.com/eric-leonardis" target="_blank" rel="noopener">SoundCloud<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://ericleonardis.bandcamp.com/" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/artist/eric-leonardis/691720" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/artist/445022/eric-leonardis" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://hmfsd.github.io/" target="_blank" rel="noopener">House Music Fridays<span class="arr" aria-hidden="true">&#8599;</span></a></li>
     </ul>
-  </nav>
 
-  <div class="page-wrap">
+    <section class="block about">
+      <p class="mono label"><span>01</span>About</p>
+      <p class="statement reveal">DJ and producer based in San Diego, blending deep, soulful house with mind bending acid energy. He is a resident DJ at House Music Fridays at the Air Conditioned Lounge and has supported artists including Mark E Quark, Miles Maeda, Mimi Raza, Duke Shin, Aaron Paar, and DJ Ala.</p>
+      <p class="sub reveal">His releases are out on House Salad Music, Piston Recordings, Cool Contest Records, Calls and Puts Records, and reflectionsFM. He has played AC Lounge, OfficeBarSD, Songbird Speakeasy, Catch One / Union Nightclub, Heartbeat, The Brass Rail, and warehouse parties across SoCal.</p>
+    </section>
 
-    <div class="page-header music-hero">
-      <img class="music-hero-img" src="images/eric-dj.jpg" alt="Eric Leonardis behind the decks on a rooftop in San Diego">
-      <div class="music-hero-text">
-      <h1>Eric Leonardis</h1>
-      <p class="subtitle">DJ and producer based in San Diego, blending deep, soulful house with mind bending acid energy. He is a resident DJ at House Music Fridays at the Air Conditioned Lounge and has supported artists including Mark E Quark, Miles Maeda, Mimi Raza, Duke Shin, Aaron Paar, and DJ Ala. His releases are out on House Salad Music, Piston Recordings, Cool Contest Records, Calls and Puts Records, and reflectionsFM. He has played AC Lounge, OfficeBarSD, Songbird Speakeasy, Catch One / Union Nightclub, Heartbeat, The Brass Rail, and warehouse parties across SoCal.</p>
-      <div style="display:flex; flex-wrap:wrap; gap:12px 16px; margin-top:14px;">
-        <a href="https://ra.co/dj/ericleonardis" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#fff; background:#000;">Resident Advisor</a>
-        <a href="https://soundcloud.com/eric-leonardis" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#fff; background:#ff5500;">SoundCloud</a>
-        <a href="https://ericleonardis.bandcamp.com/" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#fff; background:#1da0c3;">Bandcamp</a>
-        <a href="https://www.beatport.com/artist/eric-leonardis/691720" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#000; background:#01ff95;">Beatport</a>
-        <a href="https://www.traxsource.com/artist/445022/eric-leonardis" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#fff; background:#40a8e0;">Traxsource</a>
-        <a href="https://hmfsd.github.io/" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#1a1a1a; background:#c8a86e;">House Music Fridays</a>
-      </div>
-    </div>
-    </div>
-
-    <hr class="divider">
-
-    <!-- Residency -->
-    <section class="section" id="residency">
-      <p class="section-label">Residency</p>
-      <a class="featured-card" href="https://hmfsd.github.io/" target="_blank" rel="noopener">
-        <div class="featured-img">
-          <img src="images/eric-hmf.jpg" alt="Eric Leonardis at House Music Fridays" loading="lazy">
-        </div>
-        <div style="flex:1;">
-          <span class="tag tag-music">Air Conditioned Lounge · North Park, San Diego · Every Friday</span>
-          <h3>House Music Fridays, Resident DJ</h3>
+    <section class="block residency" id="residency">
+      <p class="mono label"><span>02</span>Residency</p>
+      <div class="res reveal">
+        <figure class="res-photo"><img src="images/eric-hmf.jpg" alt="Eric Leonardis at House Music Fridays" loading="lazy"></figure>
+        <div class="res-info">
+          <p class="mono kicker accent">Every Friday &nbsp;/&nbsp; North Park, San Diego</p>
+          <h2 class="display">House Music Fridays</h2>
+          <p class="mono res-venue">Resident DJ &nbsp;/&nbsp; Air Conditioned Lounge</p>
           <p>Eric is a resident at House Music Fridays, San Diego&#39;s weekly home for house music since 2015, hosted by founder Matthew Brian at Air Conditioned Lounge on 30th Street in North Park. The night has brought guests like Stacy Kidd, DJ Heather, Jesse Saunders, Gene Hunt, and Colette.</p>
-        </div>
-      </a>
-    </section>
-
-    <hr class="divider">
-
-    <!-- Releases -->
-    <section class="section" id="releases">
-      <p class="section-label">Releases</p>
-      <div class="release-list">
-        <div class="release">
-          <img src="images/covers/interconnection.jpg" alt="Interconnection EP cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Interconnection EP</div>
-            <div class="release-meta">House Salad Music · HSMD137 · July 2026</div>
-            <div class="release-desc">Interconnection, My Family</div>
-            <div class="store-links"><a class="store-btn" href="https://housesaladmusic.bandcamp.com/album/interconnection" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a><a class="store-btn" href="https://www.beatport.com/track/interconnection/29643824" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/2832311/interconnection" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/my-squad.jpg" alt="My Squad EP cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">My Squad EP</div>
-            <div class="release-meta">Cool Contest · August 2026</div>
-            <div class="release-desc">My Squad (Original Mix), My Squad (Groovluv Remix)</div>
-            <div class="store-links"><a class="store-btn" href="https://coolcontest.bandcamp.com/album/eric-leonardis-my-squad-ep" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a><a class="store-btn" href="https://www.beatport.com/release/my-squad/7173093" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/2832231/my-squad" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/deep-delirium.jpg" alt="Deep Delirium EP cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Deep Delirium EP</div>
-            <div class="release-meta">Piston Recordings · August 2025</div>
-            <div class="release-desc">Includes a remix by Jaemus (Josh Jackson)</div>
-            <div class="store-links"><a class="store-btn" href="https://pistonrecordings.bandcamp.com/album/deep-delirium-ep" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a><a class="store-btn" href="https://www.beatport.com/track/deep-delirium/20795515" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/2584072/deep-delirium-ep" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/delulu.jpg" alt="Delulu cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Delulu</div>
-            <div class="release-meta">reflectionsFM · VA RFM 12 · September 2024</div>
-            <div class="release-desc">Track on the VA RFM 12 compilation</div>
-            <div class="store-links"><a class="store-btn" href="https://reflectionsfm.bandcamp.com/track/delulu" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/acid-brunch.jpg" alt="Acid Brunch EP cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Acid Brunch EP</div>
-            <div class="release-meta">Calls and Puts Records · CAP026 · February 2024</div>
-            <div class="release-desc">Acid Brunch, Overthinking</div>
-            <div class="store-links"><a class="store-btn" href="https://www.beatport.com/release/acid-brunch/4398421" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/2166971/acid-brunch" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/dissociates-degree.jpg" alt="Dissociate&#39;s Degree cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Dissociate&#39;s Degree</div>
-            <div class="release-meta">Cool Contest · COOL052 · January 2024</div>
-            <div class="release-desc">Single</div>
-            <div class="store-links"><a class="store-btn" href="https://coolcontest.bandcamp.com/track/eric-leonardis-dissociates-degree-original-mix" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a><a class="store-btn" href="https://www.beatport.com/release/dissociates-degree/4403869" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/2170481/dissociates-degree" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a><a class="store-btn" href="https://music.apple.com/us/album/dissociates-degree-single/1743660274" target="_blank" rel="noopener" style="background:#fa2d48; color:#fff;">Apple Music</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/burning-down-remix.jpg" alt="Burning Down (Bobby Lava Remix) cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Burning Down (Bobby Lava Remix)</div>
-            <div class="release-meta">Cool Contest · COOL044 · June 2023</div>
-            <div class="release-desc">Bobby Lava remix of a track from the Self-Referential EP</div>
-            <div class="store-links"><a class="store-btn" href="https://coolcontest.bandcamp.com/track/eric-leonardis-burning-down-bobby-lava-remix" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a><a class="store-btn" href="https://www.beatport.com/release/burning-down-bobby-lava-remix/4172316" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/2044072/burning-down-bobby-lava-remix" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a><a class="store-btn" href="https://music.apple.com/us/album/burning-down-bobby-lava-remix-single/1743659603" target="_blank" rel="noopener" style="background:#fa2d48; color:#fff;">Apple Music</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/winter-comp-2020.jpg" alt="Cool Contest Winter Compilation cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Cool Contest Winter Compilation</div>
-            <div class="release-meta">Cool Contest · COOL029 · January 2020</div>
-            <div class="release-desc">Electrophysiology</div>
-            <div class="store-links"><a class="store-btn" href="https://www.beatport.com/track/electrophysiology/12987076" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://music.apple.com/us/album/cool-contest-winter-compilation/1743656670" target="_blank" rel="noopener" style="background:#fa2d48; color:#fff;">Apple Music</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/self-referential.jpg" alt="Self-Referential EP cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">Self-Referential EP</div>
-            <div class="release-meta">Cool Contest · June 2019</div>
-            <div class="release-desc">Burning Down (And No One Is Doing Shit About It), Don&#39;t Cry, Sadboi, Remains Of A Noble House</div>
-            <div class="store-links"><a class="store-btn" href="https://ericleonardis.bandcamp.com/album/self-referential-e-p" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a><a class="store-btn" href="https://www.beatport.com/release/self-referential-ep/2595787" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/1148040/self-referential" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a></div>
-          </div>
-        </div>
-        <div class="release">
-          <img src="images/covers/666-minus-363.jpg" alt="666 Minus 363 cover" loading="lazy">
-          <div class="release-info">
-            <div class="release-title">666 Minus 363</div>
-            <div class="release-meta">Cool Contest · May 2018</div>
-            <div class="release-desc">Single</div>
-            <div class="store-links"><a class="store-btn" href="https://ericleonardis.bandcamp.com/track/666-minus-363-original-mix" target="_blank" rel="noopener" style="background:#1da0c3; color:#fff;">Bandcamp</a><a class="store-btn" href="https://www.beatport.com/release/666-minus-363/2301260" target="_blank" rel="noopener" style="background:#01ff95; color:#000;">Beatport</a><a class="store-btn" href="https://www.traxsource.com/title/980116/666-minus-363" target="_blank" rel="noopener" style="background:#40a8e0; color:#fff;">Traxsource</a></div>
-          </div>
+          <a class="btn" href="https://hmfsd.github.io/" target="_blank" rel="noopener">House Music Fridays website<span class="arr" aria-hidden="true">&#8599;</span></a>
         </div>
       </div>
     </section>
 
-    <hr class="divider">
-
-    <!-- Mixes -->
-    <section class="section" id="mixes">
-      <p class="section-label">Mixes</p>
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" title="Eric Leonardis mixes on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23ff5500&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>
+    <section class="block" id="releases">
+      <p class="mono label"><span>03</span>Releases</p>
+      <div class="rel-grid">
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/interconnection.jpg" alt="Interconnection EP cover art" loading="lazy"></div>
+          <p class="mono rel-meta">House Salad Music · HSMD137 · July 2026</p>
+          <h3 class="rel-title">Interconnection EP</h3>
+          <p class="rel-desc">Interconnection, My Family</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://housesaladmusic.bandcamp.com/album/interconnection" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/track/interconnection/29643824" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/2832311/interconnection" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/my-squad.jpg" alt="My Squad EP cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Cool Contest · August 2026</p>
+          <h3 class="rel-title">My Squad EP</h3>
+          <p class="rel-desc">My Squad (Original Mix), My Squad (Groovluv Remix)</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://coolcontest.bandcamp.com/album/eric-leonardis-my-squad-ep" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/release/my-squad/7173093" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/2832231/my-squad" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/deep-delirium.jpg" alt="Deep Delirium EP cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Piston Recordings · August 2025</p>
+          <h3 class="rel-title">Deep Delirium EP</h3>
+          <p class="rel-desc">Includes a remix by Jaemus (Josh Jackson)</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://pistonrecordings.bandcamp.com/album/deep-delirium-ep" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/track/deep-delirium/20795515" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/2584072/deep-delirium-ep" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/delulu.jpg" alt="Delulu cover art" loading="lazy"></div>
+          <p class="mono rel-meta">reflectionsFM · VA RFM 12 · September 2024</p>
+          <h3 class="rel-title">Delulu</h3>
+          <p class="rel-desc">Track on the VA RFM 12 compilation</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://reflectionsfm.bandcamp.com/track/delulu" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/acid-brunch.jpg" alt="Acid Brunch EP cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Calls and Puts Records · CAP026 · February 2024</p>
+          <h3 class="rel-title">Acid Brunch EP</h3>
+          <p class="rel-desc">Acid Brunch, Overthinking</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://www.beatport.com/release/acid-brunch/4398421" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/2166971/acid-brunch" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/dissociates-degree.jpg" alt="Dissociate&#x27;s Degree cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Cool Contest · COOL052 · January 2024</p>
+          <h3 class="rel-title">Dissociate&#x27;s Degree</h3>
+          <p class="rel-desc">Single</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://coolcontest.bandcamp.com/track/eric-leonardis-dissociates-degree-original-mix" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/release/dissociates-degree/4403869" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/2170481/dissociates-degree" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://music.apple.com/us/album/dissociates-degree-single/1743660274" target="_blank" rel="noopener">Apple Music<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/burning-down-remix.jpg" alt="Burning Down (Bobby Lava Remix) cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Cool Contest · COOL044 · June 2023</p>
+          <h3 class="rel-title">Burning Down (Bobby Lava Remix)</h3>
+          <p class="rel-desc">Bobby Lava remix of a track from the Self-Referential EP</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://coolcontest.bandcamp.com/track/eric-leonardis-burning-down-bobby-lava-remix" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/release/burning-down-bobby-lava-remix/4172316" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/2044072/burning-down-bobby-lava-remix" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://music.apple.com/us/album/burning-down-bobby-lava-remix-single/1743659603" target="_blank" rel="noopener">Apple Music<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/winter-comp-2020.jpg" alt="Cool Contest Winter Compilation cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Cool Contest · COOL029 · January 2020</p>
+          <h3 class="rel-title">Cool Contest Winter Compilation</h3>
+          <p class="rel-desc">Electrophysiology</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://www.beatport.com/track/electrophysiology/12987076" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://music.apple.com/us/album/cool-contest-winter-compilation/1743656670" target="_blank" rel="noopener">Apple Music<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/self-referential.jpg" alt="Self-Referential EP cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Cool Contest · June 2019</p>
+          <h3 class="rel-title">Self-Referential EP</h3>
+          <p class="rel-desc">Burning Down (And No One Is Doing Shit About It), Don&#x27;t Cry, Sadboi, Remains Of A Noble House</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://ericleonardis.bandcamp.com/album/self-referential-e-p" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/release/self-referential-ep/2595787" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/1148040/self-referential" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+        <article class="rel reveal">
+          <div class="rel-cover"><img src="images/covers/666-minus-363.jpg" alt="666 Minus 363 cover art" loading="lazy"></div>
+          <p class="mono rel-meta">Cool Contest · May 2018</p>
+          <h3 class="rel-title">666 Minus 363</h3>
+          <p class="rel-desc">Single</p>
+          <ul class="rel-links"><li><a class="tlink" href="https://ericleonardis.bandcamp.com/track/666-minus-363-original-mix" target="_blank" rel="noopener">Bandcamp<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.beatport.com/release/666-minus-363/2301260" target="_blank" rel="noopener">Beatport<span class="arr" aria-hidden="true">&#8599;</span></a></li><li><a class="tlink" href="https://www.traxsource.com/title/980116/666-minus-363" target="_blank" rel="noopener">Traxsource<span class="arr" aria-hidden="true">&#8599;</span></a></li></ul>
+        </article>
+      </div>
     </section>
 
-    <hr class="divider">
+    <section class="block" id="mixes">
+      <p class="mono label"><span>04</span>Mixes</p>
+      <div class="mix reveal">
+        <iframe title="Eric Leonardis mixes on SoundCloud" height="420" scrolling="no" frameborder="no" allow="autoplay" loading="lazy"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23d39a5b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true"></iframe>
+      </div>
+    </section>
 
-    <!-- Shows -->
-    <section class="section" id="shows">
-      <p class="section-label">Shows</p>
+    <section class="block" id="shows">
+      <p class="mono label"><span>05</span>Shows</p>
       <div id="upcoming">
-        <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:0 0 4px;">UPCOMING</p>
-        <div class="upcoming-show" data-date="2026-12-11" style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Dec 11</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2595898" target="_blank" rel="noopener">House Music Fridays Residents Night: Matthew Brian, Henry Diaz, Candace Ferguson + Eric Leonardis</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-12-11.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-12-11.jpg" alt="Flyer, Dec 11, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="height:20px;"></div>
+        <article class="up reveal" data-date="2026-12-11">
+          <a class="up-flyer" href="images/flyers/2026-12-11.jpg" target="_blank" rel="noopener"><img src="images/flyers/2026-12-11.jpg" alt="Flyer: House Music Fridays Residents Night: Matthew Brian, Henry Diaz, Candace Ferguson + Eric Leonardis"></a>
+          <div class="up-info">
+            <p class="mono kicker accent">Next up</p>
+            <p class="up-date">Dec 11</p>
+            <h3 class="up-title">House Music Fridays Residents Night: Matthew Brian, Henry Diaz, Candace Ferguson + Eric Leonardis</h3>
+            <p class="mono up-venue">The Air Conditioned Lounge, San Diego</p>
+            <a class="btn" href="https://ra.co/events/2595898" target="_blank" rel="noopener">Details on Resident Advisor<span class="arr" aria-hidden="true">&#8599;</span></a>
+          </div>
+        </article>
       </div>
-      <div>
-        <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:0 0 4px;">2026</p>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Nov 13</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2557969" target="_blank" rel="noopener">House Music Fridays 11th Anniversary: Colette (Chicago / LA)</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-11-13.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-11-13.jpg" alt="Flyer, Nov 13, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Oct 16</div>
-          <div><div style="font-size:16px;">House Music Fridays All Vinyl: Daniel Allen (TX), Candace Ferguson + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Aug 21</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2514984" target="_blank" rel="noopener">House Music Fridays: Wally Callerio, Mai Mai + Matthew Brian B2B Eric Leonardis</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-08-21.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-08-21.jpg" alt="Flyer, Aug 21, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Aug 7</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2487074" target="_blank" rel="noopener">House Music Fridays: Matthew Brian&#39;s 50th Birthday with DJ Dazy, Bruno Browning, Vincent Kwok</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-08-07.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-08-07.jpg" alt="Flyer, Aug 7, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jul 24</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2488735" target="_blank" rel="noopener">House Music Fridays: Comic Convention Afterparty</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-07-24.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-07-24.jpg" alt="Flyer, Jul 24, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jul 10</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2480026" target="_blank" rel="noopener">House Music Fridays: Mark E Quark</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-07-10.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-07-10.jpg" alt="Flyer, Jul 10, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jul 3</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2474828" target="_blank" rel="noopener">House Music Fridays: Danny Grisa, Matthew Brian + Eric Leonardis</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-07-03.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-07-03.jpg" alt="Flyer, Jul 3, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jun 28</div>
-          <div><div style="font-size:16px;">Sunsets at Dive: Eric Leonardis (All Vinyl Set)</div><div style="font-size:14px; color:#444; margin-top:2px;">Dive Coronado at The Bower Hotel, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jun 24</div>
-          <div><div style="font-size:16px;">DK Vinyl Sessions: Eric Leonardis + Ivan Gregory</div><div style="font-size:14px; color:#444; margin-top:2px;">Office Bar, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jun 11</div>
-          <div><div style="font-size:16px;">Second Thursday Live DJ House Night</div><div style="font-size:14px; color:#444; margin-top:2px;">The Cordova Bar, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">May 15</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2435460" target="_blank" rel="noopener">House Music Fridays: Bruno Browning, Matthew Brian + Eric Leonardis</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-05-15.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-05-15.jpg" alt="Flyer, May 15, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Apr 3</div>
-          <div><div style="font-size:16px;"><a href="https://ra.co/events/2405120" target="_blank" rel="noopener">House Music Fridays: Matthew Brian, Jam Candy + Eric Leonardis</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-          <a href="images/flyers/2026-04-03.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-04-03.jpg" alt="Flyer, Apr 3, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Feb 27</div>
-          <div><div style="font-size:16px;">House Music Fridays: NEO24 (SF), BPMSLIDE (Chicago) + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Feb 6</div>
-          <div><div style="font-size:16px;">House Music Fridays: Duke Shin (Chicago)</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jan 9</div>
-          <div><div style="font-size:16px;">House Music Fridays: Eric Leonardis + Jesse Austin</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:20px 0 4px;">2025</p>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Dec 12</div>
-          <div><div style="font-size:16px;">House Music Fridays: Aaron Paar (LA), Eric Leonardis + Chuck Dilla B2B DJ Mindrive</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Oct 17</div>
-          <div><div style="font-size:16px;">House Music Fridays: Matthew Brian + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Oct 10</div>
-          <div><div style="font-size:16px;">House Music Fridays: DJ ALA, Eric Leonardis + Dathanna</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Sep 27</div>
-          <div><div style="font-size:16px;">illfunction vol 19: Oscar P, Eric Leonardis, Waterpark Jones + Trev Muello</div><div style="font-size:14px; color:#444; margin-top:2px;">Subterranean Coffee, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Sep 12</div>
-          <div><div style="font-size:16px;">House Music Fridays: Ramon Valdez, Matthew Brian + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Aug 15</div>
-          <div><div style="font-size:16px;">House Music Fridays: Mimi Raza, Jesse Austin + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Aug 1</div>
-          <div><div style="font-size:16px;">House Music Fridays: Mullie Graf, Matthew Brian + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jul 18</div>
-          <div><div style="font-size:16px;">House Music Fridays: A Guy Called Victor, Mike Mapes, Jesse Austin + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jun 20</div>
-          <div><div style="font-size:16px;">House Music Fridays: Mr. Wright, Jesse Austin + Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">May 8</div>
-          <div><div style="font-size:16px;">Second Thursdays with DJ Jimmy Kennedy + Guest DJ Eric Leonardis</div><div style="font-size:14px; color:#444; margin-top:2px;">The Cordova Bar, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">May 3</div>
-          <div><div style="font-size:16px;">House Call SD with Cool Contest Records</div><div style="font-size:14px; color:#444; margin-top:2px;">The Hole, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Apr 18</div>
-          <div><div style="font-size:16px;">House Music Fridays: Eric Leonardis, Jesse Austin + Matthew Brian</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Mar 7</div>
-          <div><div style="font-size:16px;">House Music Fridays: DJ Xboyfriend, Eric Leonardis + Jesse Austin</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:20px 0 4px;">2024</p>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Sep 6</div>
-          <div><div style="font-size:16px;">House Music Fridays: Matthew Brian, Eric Leonardis, Crystiano</div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Sep 5</div>
-          <div><div style="font-size:16px;">House Thursdays at The Local PB: Shepherd, Eric Leonardis + DWEB</div><div style="font-size:14px; color:#444; margin-top:2px;">The Local Pacific Beach, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Aug 17</div>
-          <div><div style="font-size:16px;">Houselife Records presents Special UK Headliner B2B Cade Connors, Eric Leonardis + more</div><div style="font-size:14px; color:#444; margin-top:2px;">PB Avenue, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jun 5</div>
-          <div><div style="font-size:16px;">Dance Klassique presents: Eric Leonardis, Gomez + Mr. Wright</div><div style="font-size:14px; color:#444; margin-top:2px;">Office Bar, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">May 4</div>
-          <div><div style="font-size:16px;">New Flesh Party with Mark E Quark</div><div style="font-size:14px; color:#444; margin-top:2px;">Digital Gym Cinema, San Diego</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Jan 19</div>
-          <div><div style="font-size:16px;">Housing Crisis with Scott Martin, MQ-ULTRA, Brookluhn</div><div style="font-size:14px; color:#444; margin-top:2px;">Heartbeat, Los Angeles</div></div>
-        </div>
-        <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:20px 0 4px;">2023</p>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Oct 13</div>
-          <div><div style="font-size:16px;">Fight Night</div><div style="font-size:14px; color:#444; margin-top:2px;">Heartbeat, Los Angeles</div></div>
-        </div>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Sep 1</div>
-          <div><div style="font-size:16px;">Cool Contest</div><div style="font-size:14px; color:#444; margin-top:2px;">Songbird Cafe, Los Angeles</div></div>
-        </div>
-        <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:20px 0 4px;">2019</p>
-        <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
-          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Mar 1</div>
-          <div><div style="font-size:16px;">Cool Contest presents: The Acid Kiss EP Release Party</div></div>
+      <div class="strip-wrap reveal">
+        <p class="mono kicker">Flyers</p>
+        <div class="strip">
+          <a class="strip-item" href="images/flyers/2026-11-13.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-11-13.jpg" alt="Flyer: House Music Fridays 11th Anniversary: Colette (Chicago / LA)" loading="lazy">
+            <span class="mono">Nov 13, 2026</span>
+          </a>
+          <a class="strip-item" href="images/flyers/2026-08-21.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-08-21.jpg" alt="Flyer: House Music Fridays: Wally Callerio, Mai Mai + Matthew Brian B2B Eric Leonardis" loading="lazy">
+            <span class="mono">Aug 21, 2026</span>
+          </a>
+          <a class="strip-item" href="images/flyers/2026-08-07.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-08-07.jpg" alt="Flyer: House Music Fridays: Matthew Brian&#x27;s 50th Birthday with DJ Dazy, Bruno Browning, Vincent Kwok" loading="lazy">
+            <span class="mono">Aug 7, 2026</span>
+          </a>
+          <a class="strip-item" href="images/flyers/2026-07-24.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-07-24.jpg" alt="Flyer: House Music Fridays: Comic Convention Afterparty" loading="lazy">
+            <span class="mono">Jul 24, 2026</span>
+          </a>
+          <a class="strip-item" href="images/flyers/2026-07-10.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-07-10.jpg" alt="Flyer: House Music Fridays: Mark E Quark" loading="lazy">
+            <span class="mono">Jul 10, 2026</span>
+          </a>
+          <a class="strip-item" href="images/flyers/2026-07-03.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-07-03.jpg" alt="Flyer: House Music Fridays: Danny Grisa, Matthew Brian + Eric Leonardis" loading="lazy">
+            <span class="mono">Jul 3, 2026</span>
+          </a>
+          <a class="strip-item" href="images/flyers/2026-05-15.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-05-15.jpg" alt="Flyer: House Music Fridays: Bruno Browning, Matthew Brian + Eric Leonardis" loading="lazy">
+            <span class="mono">May 15, 2026</span>
+          </a>
+          <a class="strip-item" href="images/flyers/2026-04-03.jpg" target="_blank" rel="noopener">
+            <img src="images/flyers/2026-04-03.jpg" alt="Flyer: House Music Fridays: Matthew Brian, Jam Candy + Eric Leonardis" loading="lazy">
+            <span class="mono">Apr 3, 2026</span>
+          </a>
         </div>
       </div>
-      <p style="font-size:14px; color:#444; margin-top:14px;">Event pages and flyers on <a href="https://ra.co/dj/ericleonardis/past-events" target="_blank" rel="noopener" style="color:#2563eb;">Resident Advisor</a>.</p>
+      <div class="archive">
+        <div class="year reveal">
+          <h3 class="year-num">2026</h3>
+          <ol class="rows">
+            <li class="row">
+              <span class="mono row-date">Nov 13</span>
+              <span class="row-main"><span class="row-title">House Music Fridays 11th Anniversary: Colette (Chicago / LA)</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2557969" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-11-13.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-11-13.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Oct 16</span>
+              <span class="row-main"><span class="row-title">House Music Fridays All Vinyl: Daniel Allen (TX), Candace Ferguson + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Aug 21</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Wally Callerio, Mai Mai + Matthew Brian B2B Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2514984" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-08-21.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-08-21.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Aug 7</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Matthew Brian&#x27;s 50th Birthday with DJ Dazy, Bruno Browning, Vincent Kwok</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2487074" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-08-07.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-08-07.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jul 24</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Comic Convention Afterparty</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2488735" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-07-24.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-07-24.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jul 10</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Mark E Quark</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2480026" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-07-10.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-07-10.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jul 3</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Danny Grisa, Matthew Brian + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2474828" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-07-03.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-07-03.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jun 28</span>
+              <span class="row-main"><span class="row-title">Sunsets at Dive: Eric Leonardis (All Vinyl Set)</span><span class="row-venue">Dive Coronado at The Bower Hotel, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jun 24</span>
+              <span class="row-main"><span class="row-title">DK Vinyl Sessions: Eric Leonardis + Ivan Gregory</span><span class="row-venue">Office Bar, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jun 11</span>
+              <span class="row-main"><span class="row-title">Second Thursday Live DJ House Night</span><span class="row-venue">The Cordova Bar, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">May 15</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Bruno Browning, Matthew Brian + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2435460" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-05-15.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-05-15.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Apr 3</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Matthew Brian, Jam Candy + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"><a class="tlink small" href="https://ra.co/events/2405120" target="_blank" rel="noopener">RA<span class="arr" aria-hidden="true">&#8599;</span></a></span>
+              <a class="row-flyer" href="images/flyers/2026-04-03.jpg" target="_blank" rel="noopener" aria-label="Flyer"><img src="images/flyers/2026-04-03.jpg" alt="" loading="lazy"></a>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Feb 27</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: NEO24 (SF), BPMSLIDE (Chicago) + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Feb 6</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Duke Shin (Chicago)</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jan 9</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Eric Leonardis + Jesse Austin</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+          </ol>
+        </div>
+        <div class="year reveal">
+          <h3 class="year-num">2025</h3>
+          <ol class="rows">
+            <li class="row">
+              <span class="mono row-date">Dec 12</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Aaron Paar (LA), Eric Leonardis + Chuck Dilla B2B DJ Mindrive</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Oct 17</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Matthew Brian + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Oct 10</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: DJ ALA, Eric Leonardis + Dathanna</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Sep 27</span>
+              <span class="row-main"><span class="row-title">illfunction vol 19: Oscar P, Eric Leonardis, Waterpark Jones + Trev Muello</span><span class="row-venue">Subterranean Coffee, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Sep 12</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Ramon Valdez, Matthew Brian + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Aug 15</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Mimi Raza, Jesse Austin + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Aug 1</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Mullie Graf, Matthew Brian + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jul 18</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: A Guy Called Victor, Mike Mapes, Jesse Austin + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jun 20</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Mr. Wright, Jesse Austin + Eric Leonardis</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">May 8</span>
+              <span class="row-main"><span class="row-title">Second Thursdays with DJ Jimmy Kennedy + Guest DJ Eric Leonardis</span><span class="row-venue">The Cordova Bar, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">May 3</span>
+              <span class="row-main"><span class="row-title">House Call SD with Cool Contest Records</span><span class="row-venue">The Hole, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Apr 18</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Eric Leonardis, Jesse Austin + Matthew Brian</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Mar 7</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: DJ Xboyfriend, Eric Leonardis + Jesse Austin</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+          </ol>
+        </div>
+        <div class="year reveal">
+          <h3 class="year-num">2024</h3>
+          <ol class="rows">
+            <li class="row">
+              <span class="mono row-date">Sep 6</span>
+              <span class="row-main"><span class="row-title">House Music Fridays: Matthew Brian, Eric Leonardis, Crystiano</span><span class="row-venue">The Air Conditioned Lounge, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Sep 5</span>
+              <span class="row-main"><span class="row-title">House Thursdays at The Local PB: Shepherd, Eric Leonardis + DWEB</span><span class="row-venue">The Local Pacific Beach, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Aug 17</span>
+              <span class="row-main"><span class="row-title">Houselife Records presents Special UK Headliner B2B Cade Connors, Eric Leonardis + more</span><span class="row-venue">PB Avenue, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jun 5</span>
+              <span class="row-main"><span class="row-title">Dance Klassique presents: Eric Leonardis, Gomez + Mr. Wright</span><span class="row-venue">Office Bar, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">May 4</span>
+              <span class="row-main"><span class="row-title">New Flesh Party with Mark E Quark</span><span class="row-venue">Digital Gym Cinema, San Diego</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Jan 19</span>
+              <span class="row-main"><span class="row-title">Housing Crisis with Scott Martin, MQ-ULTRA, Brookluhn</span><span class="row-venue">Heartbeat, Los Angeles</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+          </ol>
+        </div>
+        <div class="year reveal">
+          <h3 class="year-num">2023</h3>
+          <ol class="rows">
+            <li class="row">
+              <span class="mono row-date">Oct 13</span>
+              <span class="row-main"><span class="row-title">Fight Night</span><span class="row-venue">Heartbeat, Los Angeles</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+            <li class="row">
+              <span class="mono row-date">Sep 1</span>
+              <span class="row-main"><span class="row-title">Cool Contest</span><span class="row-venue">Songbird Cafe, Los Angeles</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+          </ol>
+        </div>
+        <div class="year reveal">
+          <h3 class="year-num">2019</h3>
+          <ol class="rows">
+            <li class="row">
+              <span class="mono row-date">Mar 1</span>
+              <span class="row-main"><span class="row-title">Cool Contest presents: The Acid Kiss EP Release Party</span></span>
+              <span class="row-ra"></span>
+              <span class="row-flyer empty"></span>
+            </li>
+          </ol>
+        </div>
+      </div>
+      <p class="mono note">More event pages on <a class="tlink" href="https://ra.co/dj/ericleonardis/past-events" target="_blank" rel="noopener">Resident Advisor<span class="arr" aria-hidden="true">&#8599;</span></a></p>
     </section>
 
-  </div><!-- /.page-wrap -->
+  </main>
 
-  <footer>
-    <a href="mailto:leonardiseric@gmail.com">email: leonardiseric@gmail.com</a>
-    <a href="https://ericleonardis.github.io/">Science: ericleonardis.github.io</a>
+  <footer class="foot">
+    <p class="mono label"><span>06</span>Contact</p>
+    <a class="foot-mail" href="mailto:leonardiseric@gmail.com">leonardiseric@gmail.com</a>
+    <div class="foot-row mono">
+      <span>Eric Leonardis, San Diego</span>
+      <a class="tlink" href="https://ericleonardis.github.io/" target="_blank" rel="noopener">Science<span class="arr" aria-hidden="true">&#8599;</span></a>
+    </div>
   </footer>
 
   <script>
-    document.querySelector('.nav-toggle').addEventListener('click', function () {
-      document.querySelector('.nav-links').classList.toggle('open');
-    });
-    // Hide upcoming shows once their date has passed; hide the block if none are left.
+    // Hide upcoming shows after their date; hide the block if none are left.
     (function () {
       var today = new Date(); today.setHours(0, 0, 0, 0);
-      var shows = document.querySelectorAll('.upcoming-show'), left = 0;
-      shows.forEach(function (el) {
-        var d = new Date(el.dataset.date + 'T23:59:59');
-        if (d < today) { el.style.display = 'none'; } else { left++; }
+      var left = 0;
+      document.querySelectorAll('.up').forEach(function (el) {
+        if (new Date(el.dataset.date + 'T23:59:59') < today) el.remove(); else left++;
       });
-      if (!left) document.getElementById('upcoming').style.display = 'none';
+      if (!left) document.getElementById('upcoming').remove();
+    })();
+    // Fade sections in as they scroll into view.
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        els.forEach(function (el) { el.classList.add('in'); }); return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+    // Nav gets a backdrop once you scroll.
+    (function () {
+      var nav = document.querySelector('.nav');
+      var f = function () { nav.classList.toggle('scrolled', scrollY > 40); };
+      f(); addEventListener('scroll', f, { passive: true });
     })();
   </script>
-
 </body>
 </html>

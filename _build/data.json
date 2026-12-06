@@ -1,0 +1,504 @@
+{
+ "releases": [
+  {
+   "title": "Interconnection EP",
+   "cover": "interconnection",
+   "meta": "House Salad Music · HSMD137 · July 2026",
+   "desc": "Interconnection, My Family",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://housesaladmusic.bandcamp.com/album/interconnection"
+    },
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/track/interconnection/29643824"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/2832311/interconnection"
+    }
+   ]
+  },
+  {
+   "title": "My Squad EP",
+   "cover": "my-squad",
+   "meta": "Cool Contest · August 2026",
+   "desc": "My Squad (Original Mix), My Squad (Groovluv Remix)",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://coolcontest.bandcamp.com/album/eric-leonardis-my-squad-ep"
+    },
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/release/my-squad/7173093"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/2832231/my-squad"
+    }
+   ]
+  },
+  {
+   "title": "Deep Delirium EP",
+   "cover": "deep-delirium",
+   "meta": "Piston Recordings · August 2025",
+   "desc": "Includes a remix by Jaemus (Josh Jackson)",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://pistonrecordings.bandcamp.com/album/deep-delirium-ep"
+    },
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/track/deep-delirium/20795515"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/2584072/deep-delirium-ep"
+    }
+   ]
+  },
+  {
+   "title": "Delulu",
+   "cover": "delulu",
+   "meta": "reflectionsFM · VA RFM 12 · September 2024",
+   "desc": "Track on the VA RFM 12 compilation",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://reflectionsfm.bandcamp.com/track/delulu"
+    }
+   ]
+  },
+  {
+   "title": "Acid Brunch EP",
+   "cover": "acid-brunch",
+   "meta": "Calls and Puts Records · CAP026 · February 2024",
+   "desc": "Acid Brunch, Overthinking",
+   "links": [
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/release/acid-brunch/4398421"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/2166971/acid-brunch"
+    }
+   ]
+  },
+  {
+   "title": "Dissociate's Degree",
+   "cover": "dissociates-degree",
+   "meta": "Cool Contest · COOL052 · January 2024",
+   "desc": "Single",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://coolcontest.bandcamp.com/track/eric-leonardis-dissociates-degree-original-mix"
+    },
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/release/dissociates-degree/4403869"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/2170481/dissociates-degree"
+    },
+    {
+     "name": "Apple Music",
+     "url": "https://music.apple.com/us/album/dissociates-degree-single/1743660274"
+    }
+   ]
+  },
+  {
+   "title": "Burning Down (Bobby Lava Remix)",
+   "cover": "burning-down-remix",
+   "meta": "Cool Contest · COOL044 · June 2023",
+   "desc": "Bobby Lava remix of a track from the Self-Referential EP",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://coolcontest.bandcamp.com/track/eric-leonardis-burning-down-bobby-lava-remix"
+    },
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/release/burning-down-bobby-lava-remix/4172316"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/2044072/burning-down-bobby-lava-remix"
+    },
+    {
+     "name": "Apple Music",
+     "url": "https://music.apple.com/us/album/burning-down-bobby-lava-remix-single/1743659603"
+    }
+   ]
+  },
+  {
+   "title": "Cool Contest Winter Compilation",
+   "cover": "winter-comp-2020",
+   "meta": "Cool Contest · COOL029 · January 2020",
+   "desc": "Electrophysiology",
+   "links": [
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/track/electrophysiology/12987076"
+    },
+    {
+     "name": "Apple Music",
+     "url": "https://music.apple.com/us/album/cool-contest-winter-compilation/1743656670"
+    }
+   ]
+  },
+  {
+   "title": "Self-Referential EP",
+   "cover": "self-referential",
+   "meta": "Cool Contest · June 2019",
+   "desc": "Burning Down (And No One Is Doing Shit About It), Don't Cry, Sadboi, Remains Of A Noble House",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://ericleonardis.bandcamp.com/album/self-referential-e-p"
+    },
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/release/self-referential-ep/2595787"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/1148040/self-referential"
+    }
+   ]
+  },
+  {
+   "title": "666 Minus 363",
+   "cover": "666-minus-363",
+   "meta": "Cool Contest · May 2018",
+   "desc": "Single",
+   "links": [
+    {
+     "name": "Bandcamp",
+     "url": "https://ericleonardis.bandcamp.com/track/666-minus-363-original-mix"
+    },
+    {
+     "name": "Beatport",
+     "url": "https://www.beatport.com/release/666-minus-363/2301260"
+    },
+    {
+     "name": "Traxsource",
+     "url": "https://www.traxsource.com/title/980116/666-minus-363"
+    }
+   ]
+  }
+ ],
+ "upcoming": [
+  {
+   "dateISO": "2026-12-11",
+   "date": "Dec 11",
+   "link": "https://ra.co/events/2595898",
+   "title": "House Music Fridays Residents Night: Matthew Brian, Henry Diaz, Candace Ferguson + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "flyer": "2026-12-11.jpg"
+  }
+ ],
+ "shows": [
+  {
+   "year": "2026",
+   "date": "Nov 13",
+   "title": "House Music Fridays 11th Anniversary: Colette (Chicago / LA)",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2557969",
+   "flyer": "2026-11-13.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Oct 16",
+   "title": "House Music Fridays All Vinyl: Daniel Allen (TX), Candace Ferguson + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2026",
+   "date": "Aug 21",
+   "title": "House Music Fridays: Wally Callerio, Mai Mai + Matthew Brian B2B Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2514984",
+   "flyer": "2026-08-21.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Aug 7",
+   "title": "House Music Fridays: Matthew Brian's 50th Birthday with DJ Dazy, Bruno Browning, Vincent Kwok",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2487074",
+   "flyer": "2026-08-07.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Jul 24",
+   "title": "House Music Fridays: Comic Convention Afterparty",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2488735",
+   "flyer": "2026-07-24.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Jul 10",
+   "title": "House Music Fridays: Mark E Quark",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2480026",
+   "flyer": "2026-07-10.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Jul 3",
+   "title": "House Music Fridays: Danny Grisa, Matthew Brian + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2474828",
+   "flyer": "2026-07-03.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Jun 28",
+   "title": "Sunsets at Dive: Eric Leonardis (All Vinyl Set)",
+   "venue": "Dive Coronado at The Bower Hotel, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2026",
+   "date": "Jun 24",
+   "title": "DK Vinyl Sessions: Eric Leonardis + Ivan Gregory",
+   "venue": "Office Bar, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2026",
+   "date": "Jun 11",
+   "title": "Second Thursday Live DJ House Night",
+   "venue": "The Cordova Bar, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2026",
+   "date": "May 15",
+   "title": "House Music Fridays: Bruno Browning, Matthew Brian + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2435460",
+   "flyer": "2026-05-15.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Apr 3",
+   "title": "House Music Fridays: Matthew Brian, Jam Candy + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "https://ra.co/events/2405120",
+   "flyer": "2026-04-03.jpg"
+  },
+  {
+   "year": "2026",
+   "date": "Feb 27",
+   "title": "House Music Fridays: NEO24 (SF), BPMSLIDE (Chicago) + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2026",
+   "date": "Feb 6",
+   "title": "House Music Fridays: Duke Shin (Chicago)",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2026",
+   "date": "Jan 9",
+   "title": "House Music Fridays: Eric Leonardis + Jesse Austin",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Dec 12",
+   "title": "House Music Fridays: Aaron Paar (LA), Eric Leonardis + Chuck Dilla B2B DJ Mindrive",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Oct 17",
+   "title": "House Music Fridays: Matthew Brian + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Oct 10",
+   "title": "House Music Fridays: DJ ALA, Eric Leonardis + Dathanna",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Sep 27",
+   "title": "illfunction vol 19: Oscar P, Eric Leonardis, Waterpark Jones + Trev Muello",
+   "venue": "Subterranean Coffee, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Sep 12",
+   "title": "House Music Fridays: Ramon Valdez, Matthew Brian + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Aug 15",
+   "title": "House Music Fridays: Mimi Raza, Jesse Austin + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Aug 1",
+   "title": "House Music Fridays: Mullie Graf, Matthew Brian + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Jul 18",
+   "title": "House Music Fridays: A Guy Called Victor, Mike Mapes, Jesse Austin + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Jun 20",
+   "title": "House Music Fridays: Mr. Wright, Jesse Austin + Eric Leonardis",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "May 8",
+   "title": "Second Thursdays with DJ Jimmy Kennedy + Guest DJ Eric Leonardis",
+   "venue": "The Cordova Bar, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "May 3",
+   "title": "House Call SD with Cool Contest Records",
+   "venue": "The Hole, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Apr 18",
+   "title": "House Music Fridays: Eric Leonardis, Jesse Austin + Matthew Brian",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2025",
+   "date": "Mar 7",
+   "title": "House Music Fridays: DJ Xboyfriend, Eric Leonardis + Jesse Austin",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2024",
+   "date": "Sep 6",
+   "title": "House Music Fridays: Matthew Brian, Eric Leonardis, Crystiano",
+   "venue": "The Air Conditioned Lounge, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2024",
+   "date": "Sep 5",
+   "title": "House Thursdays at The Local PB: Shepherd, Eric Leonardis + DWEB",
+   "venue": "The Local Pacific Beach, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2024",
+   "date": "Aug 17",
+   "title": "Houselife Records presents Special UK Headliner B2B Cade Connors, Eric Leonardis + more",
+   "venue": "PB Avenue, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2024",
+   "date": "Jun 5",
+   "title": "Dance Klassique presents: Eric Leonardis, Gomez + Mr. Wright",
+   "venue": "Office Bar, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2024",
+   "date": "May 4",
+   "title": "New Flesh Party with Mark E Quark",
+   "venue": "Digital Gym Cinema, San Diego",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2024",
+   "date": "Jan 19",
+   "title": "Housing Crisis with Scott Martin, MQ-ULTRA, Brookluhn",
+   "venue": "Heartbeat, Los Angeles",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2023",
+   "date": "Oct 13",
+   "title": "Fight Night",
+   "venue": "Heartbeat, Los Angeles",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2023",
+   "date": "Sep 1",
+   "title": "Cool Contest",
+   "venue": "Songbird Cafe, Los Angeles",
+   "link": "",
+   "flyer": ""
+  },
+  {
+   "year": "2019",
+   "date": "Mar 1",
+   "title": "Cool Contest presents: The Acid Kiss EP Release Party",
+   "venue": "",
+   "link": "",
+   "flyer": ""
+  }
+ ]
+}
