@@ -181,7 +181,7 @@ page = f'''<!DOCTYPE html>
           <img class="res-logo" src="images/brand/hmf-logo.png" alt="House Music Fridays">
           <p class="meta">Resident DJ · Air Conditioned Lounge, San Diego</p>
           <p>Eric is a resident at House Music Fridays, San Diego&#39;s weekly home for house music since 2015, hosted by founder Matthew Brian at Air Conditioned Lounge on 30th Street in North Park. The night has brought guests like Stacy Kidd, DJ Heather, Jesse Saunders, Gene Hunt, and Colette.</p>
-          <a class="btn" href="{HMF}" target="_blank" rel="noopener">House Music Fridays website &#8599;</a>
+          <a class="btn" href="{HMF}" target="_blank" rel="noopener">HMF website &#8599;</a>
         </div>
       </div>
     </section>
