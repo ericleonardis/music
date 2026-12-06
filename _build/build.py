@@ -174,7 +174,7 @@ page = f'''<!DOCTYPE html>
     </section>
 
     <section class="sec" id="residency">
-      <div class="sec-head"><h2>Residency</h2><span class="meta">Every Friday · North Park</span></div>
+      <div class="sec-head"><h2>DJ Residency</h2><span class="meta">Every Friday · North Park</span></div>
       <div class="res">
         <figure class="card res-photo"><img src="images/eric-hmf.jpg" alt="Eric Leonardis at House Music Fridays" loading="lazy"></figure>
         <div class="card cream res-info">
