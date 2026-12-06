@@ -92,6 +92,10 @@ strip = "".join(f'''
             <span class="meta">{e(s["date"])}, {e(s["year"])}</span>
           </a>''' for s in flyers)
 
+def fb(u):
+    return (f'<a class="btn white" href="{e(u["facebook"])}" target="_blank" rel="noopener">Facebook event &#8599;</a>'
+            if u.get("facebook") else "")
+
 upcoming = "".join(f'''
       <article class="card yellow up" data-date="{e(u["dateISO"])}">
         <a class="up-flyer" href="images/flyers/{e(u["flyer"])}" target="_blank" rel="noopener"><img src="images/flyers/{e(u["flyer"])}" alt="Flyer: {e(u["title"])}"></a>
@@ -99,7 +103,7 @@ upcoming = "".join(f'''
           <p class="meta">Next show · {e(u["date"])}</p>
           <h3 class="up-title">{e(u["title"])}</h3>
           <p class="up-venue">{e(u["venue"])}</p>
-          <a class="btn" href="{e(u["link"])}" target="_blank" rel="noopener">Details on RA &#8599;</a>
+          <div class="btns"><a class="btn" href="{e(u["link"])}" target="_blank" rel="noopener">Details on RA &#8599;</a>{fb(u)}</div>
         </div>
       </article>''' for u in d["upcoming"])
 

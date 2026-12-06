@@ -41,6 +41,8 @@ main { max-width: calc(var(--max) + 2 * var(--pad)); margin: 0 auto; padding: 0 
   border: var(--b); border-radius: 999px; box-shadow: 3px 3px 0 var(--ink);
   transition: transform 0.15s, box-shadow 0.15s;
 }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn.white { background: #fff; }
 .btn:hover { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
 
 /* Header */
