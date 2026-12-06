@@ -7,18 +7,26 @@
   <meta name="description" content="DJ and producer based in San Diego, blending deep, soulful house with acid. Resident at House Music Fridays, Air Conditioned Lounge.">
   <meta property="og:title" content="Eric Leonardis | DJ and Producer">
   <meta property="og:description" content="DJ and producer based in San Diego, blending deep, soulful house with acid. Resident at House Music Fridays, Air Conditioned Lounge.">
-  <meta property="og:image" content="https://ericleonardis.github.io/music/images/eric-hmf.jpg">
+  <meta property="og:image" content="https://ericleonardis.github.io/music/images/eric-dj.jpg">
   <meta property="og:url" content="https://ericleonardis.github.io/music/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Eric Leonardis | DJ and Producer">
   <meta name="twitter:description" content="DJ and producer based in San Diego, blending deep, soulful house with acid. Resident at House Music Fridays, Air Conditioned Lounge.">
-  <meta name="twitter:image" content="https://ericleonardis.github.io/music/images/eric-hmf.jpg">
+  <meta name="twitter:image" content="https://ericleonardis.github.io/music/images/eric-dj.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/main.css">
+  <style>
+    .music-hero { display:flex; gap:32px; align-items:center; }
+    .music-hero-img { width:300px; height:300px; object-fit:cover; border-radius:8px; flex-shrink:0; }
+    @media (max-width: 768px) {
+      .music-hero { flex-direction:column; align-items:flex-start; gap:20px; }
+      .music-hero-img { width:100%; height:auto; aspect-ratio:1/1; }
+    }
+  </style>
 </head>
 <body>
 
@@ -36,7 +44,9 @@
 
   <div class="page-wrap">
 
-    <div class="page-header">
+    <div class="page-header music-hero">
+      <img class="music-hero-img" src="images/eric-dj.jpg" alt="Eric Leonardis behind the decks on a rooftop in San Diego">
+      <div class="music-hero-text">
       <h1>Eric Leonardis</h1>
       <p class="subtitle">DJ and producer based in San Diego, blending deep, soulful house with mind bending acid energy. Resident DJ at House Music Fridays at the Air Conditioned Lounge. I&#39;ve supported artists including Mark E Quark, Miles Maeda, Mimi Raza, Duke Shin, Aaron Paar, and DJ Ala. My releases are out on House Salad Music, Piston Recordings, Cool Contest Records, Calls and Puts Records, and reflectionsFM, and I&#39;ve played AC Lounge, OfficeBarSD, Songbird Speakeasy, Catch One / Union Nightclub, Heartbeat, The Brass Rail, and warehouse parties across SoCal.</p>
       <div style="display:flex; flex-wrap:wrap; gap:12px 16px; margin-top:14px;">
@@ -45,6 +55,7 @@
         <a href="https://bandcamp.com/ericleonardis" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#fff; background:#1da0c3;">Bandcamp</a>
         <a href="https://hmfsd.github.io/" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#1a1a1a; background:#c8a86e;">House Music Fridays</a>
       </div>
+    </div>
     </div>
 
     <hr class="divider">
