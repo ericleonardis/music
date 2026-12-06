@@ -26,7 +26,6 @@
     <a class="nav-logo" href="./">Eric Leonardis</a>
     <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
     <ul class="nav-links">
-      <li><a href="#upcoming">Next Show</a></li>
       <li><a href="#residency">Residency</a></li>
       <li><a href="#releases">Releases</a></li>
       <li><a href="#mixes">Mixes</a></li>
@@ -47,24 +46,6 @@
         <a href="https://x.com/EricLeonardis" target="_blank" rel="noopener" style="font-size:13px; font-weight:500; padding:6px 14px; border-radius:4px; letter-spacing:0.5px; color:#fff; background:#1a1a1a;">X / Twitter</a>
       </div>
     </div>
-
-    <hr class="divider">
-
-    <!-- Upcoming -->
-    <section class="section" id="upcoming">
-      <p class="section-label">Next Show</p>
-      <a class="featured-card" href="https://ra.co/events/2595898" target="_blank" rel="noopener">
-        <div class="featured-img">
-          <img src="images/flyers/2026-12-11.jpg" alt="Flyer, House Music Fridays Residents Night, December 11, 2026" loading="lazy">
-        </div>
-        <div style="flex:1;">
-          <span class="tag tag-music">Friday, December 11, 2026 · Air Conditioned Lounge, San Diego</span>
-          <h3>House Music Fridays Residents Night</h3>
-          <p>Matthew Brian, Henry Diaz, Candace Ferguson + Eric Leonardis.</p>
-          <div class="meta">Tickets and details on Resident Advisor</div>
-        </div>
-      </a>
-    </section>
 
     <hr class="divider">
 
@@ -154,9 +135,18 @@
 
     <hr class="divider">
 
-    <!-- Past Shows -->
+    <!-- Shows -->
     <section class="section" id="shows">
-      <p class="section-label">Past Shows</p>
+      <p class="section-label">Shows</p>
+      <div id="upcoming">
+        <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:0 0 4px;">UPCOMING</p>
+        <div class="upcoming-show" data-date="2026-12-11" style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
+          <div style="width:56px; flex-shrink:0; font-size:14px; color:#444;">Dec 11</div>
+          <div><div style="font-size:16px;"><a href="https://ra.co/events/2595898" target="_blank" rel="noopener">House Music Fridays Residents Night: Matthew Brian, Henry Diaz, Candace Ferguson + Eric Leonardis</a></div><div style="font-size:14px; color:#444; margin-top:2px;">The Air Conditioned Lounge, San Diego</div></div>
+          <a href="images/flyers/2026-12-11.jpg" target="_blank" rel="noopener" style="margin-left:auto; flex-shrink:0;"><img src="images/flyers/2026-12-11.jpg" alt="Flyer, Dec 11, 2026" loading="lazy" style="width:56px; height:56px; object-fit:cover; border-radius:4px;"></a>
+        </div>
+        <div style="height:20px;"></div>
+      </div>
       <div>
         <p style="font-size:13px; font-weight:500; letter-spacing:1px; color:#888; margin:0 0 4px;">2026</p>
         <div style="display:flex; gap:16px; padding:10px 0; border-bottom:1px solid #f0f0f0;">
@@ -334,6 +324,16 @@
     document.querySelector('.nav-toggle').addEventListener('click', function () {
       document.querySelector('.nav-links').classList.toggle('open');
     });
+    // Hide upcoming shows once their date has passed; hide the block if none are left.
+    (function () {
+      var today = new Date(); today.setHours(0, 0, 0, 0);
+      var shows = document.querySelectorAll('.upcoming-show'), left = 0;
+      shows.forEach(function (el) {
+        var d = new Date(el.dataset.date + 'T23:59:59');
+        if (d < today) { el.style.display = 'none'; } else { left++; }
+      });
+      if (!left) document.getElementById('upcoming').style.display = 'none';
+    })();
   </script>
 
 </body>
