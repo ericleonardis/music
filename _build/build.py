@@ -4,44 +4,70 @@ import json, os
 from html import escape as e
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-d = json.load(open(os.path.join(ROOT, "_build", "data.json")))
+B = os.path.join(ROOT, "_build")
+d = json.load(open(os.path.join(B, "data.json")))
 
-ARROW = '<span class="arr" aria-hidden="true">&#8599;</span>'
+def icon_path(name):
+    return open(os.path.join(B, "icons", name + ".txt")).read().strip()
 
-def ext(url, text, cls="tlink"):
-    return f'<a class="{cls}" href="{e(url)}" target="_blank" rel="noopener">{text}{ARROW}</a>'
+def svg(name):
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{icon_path(name)}"/></svg>'
+
+ICON = {
+    "SoundCloud": "soundcloud", "Bandcamp": "bandcamp", "Beatport": "beatport",
+    "Traxsource": "traxsource", "Instagram": "instagram", "Apple Music": "applemusic",
+}
+
+def glyph(name):
+    if name == "Resident Advisor":
+        return '<span class="ra" aria-hidden="true">RA</span>'
+    return svg(ICON[name])
+
+def icon_btn(name, url, cls="ico"):
+    return (f'<a class="{cls}" href="{e(url)}" target="_blank" rel="noopener" '
+            f'aria-label="{e(name)}" title="{e(name)}">{glyph(name)}</a>')
 
 profiles = [
     ("Resident Advisor", "https://ra.co/dj/ericleonardis"),
+    ("Instagram", "https://instagram.com/ericleonardis"),
     ("SoundCloud", "https://soundcloud.com/eric-leonardis"),
     ("Bandcamp", "https://ericleonardis.bandcamp.com/"),
     ("Beatport", "https://www.beatport.com/artist/eric-leonardis/691720"),
     ("Traxsource", "https://www.traxsource.com/artist/445022/eric-leonardis"),
-    ("House Music Fridays", "https://hmfsd.github.io/"),
 ]
+HMF = "https://hmfsd.github.io/"
+
+def icon_row(cls=""):
+    return (f'<div class="icons {cls}">' + "".join(icon_btn(n, u) for n, u in profiles) +
+            f'<a class="hmf-pill" href="{HMF}" target="_blank" rel="noopener" title="House Music Fridays">'
+            f'<img src="images/brand/hmf-logo.png" alt="House Music Fridays"></a></div>')
 
 def release_card(r):
-    links = "".join(f'<li>{ext(l["url"], e(l["name"]))}</li>' for l in r["links"])
+    links = "".join(icon_btn(l["name"], l["url"], "ico sm") for l in r["links"])
+    parts = [p.strip() for p in r["meta"].split("·")]
+    label, date = parts[0], parts[-1]
+    cat = " · ".join(parts[1:-1])
     desc = f'<p class="rel-desc">{e(r["desc"])}</p>' if r["desc"] else ""
     return f'''
-        <article class="rel reveal">
+        <article class="rel">
           <div class="rel-cover"><img src="images/covers/{e(r["cover"])}.jpg" alt="{e(r["title"])} cover art" loading="lazy"></div>
-          <p class="rel-meta">{e(r["meta"])}</p>
           <h3 class="rel-title">{e(r["title"])}</h3>
+          <p class="rel-label">{e(label)}</p>
+          <p class="meta">{e(" · ".join(x for x in [cat, date] if x))}</p>
           {desc}
-          <ul class="rel-links">{links}</ul>
+          <div class="rel-links">{links}</div>
         </article>'''
 
 def show_row(s):
-    title = e(s["title"])
-    ra = ext(s["link"], "RA", "tlink small") if s["link"] else ""
+    ra = (f'<a class="ra-link" href="{e(s["link"])}" target="_blank" rel="noopener">RA&nbsp;&#8599;</a>'
+          if s["link"] else "")
     flyer = (f'<a class="row-flyer" href="images/flyers/{e(s["flyer"])}" target="_blank" rel="noopener" aria-label="Flyer">'
-             f'<img src="images/flyers/{e(s["flyer"])}" alt="" loading="lazy"></a>') if s["flyer"] else '<span class="row-flyer empty"></span>'
+             f'<img src="images/flyers/{e(s["flyer"])}" alt="" loading="lazy"></a>') if s["flyer"] else '<span class="row-flyer"></span>'
     venue = f'<span class="row-venue">{e(s["venue"])}</span>' if s["venue"] else ""
     return f'''
             <li class="row">
-              <span class="row-date">{e(s["date"])}</span>
-              <span class="row-main"><span class="row-title">{title}</span>{venue}</span>
+              <span class="meta row-date">{e(s["date"])}</span>
+              <span class="row-main"><span class="row-title">{e(s["title"])}</span>{venue}</span>
               <span class="row-ra">{ra}</span>
               {flyer}
             </li>'''
@@ -51,32 +77,37 @@ for s in d["shows"]:
     if not years or years[-1][0] != s["year"]:
         years.append((s["year"], []))
     years[-1][1].append(s)
-
 archive = "".join(f'''
-        <div class="year reveal">
-          <h3 class="year-num">{y}</h3>
-          <ol class="rows">{"".join(show_row(s) for s in rows)}
-          </ol>
-        </div>''' for y, rows in years)
+          <div class="year">
+            <h3 class="year-num">{y}</h3>
+            <ol class="rows">{"".join(show_row(s) for s in rows)}
+            </ol>
+          </div>''' for y, rows in years)
 
 flyers = [s for s in d["shows"] if s["flyer"]]
 strip = "".join(f'''
           <a class="strip-item" href="images/flyers/{e(s["flyer"])}" target="_blank" rel="noopener">
             <img src="images/flyers/{e(s["flyer"])}" alt="Flyer: {e(s["title"])}" loading="lazy">
-            <span class="mono">{e(s["date"])}, {e(s["year"])}</span>
+            <span class="meta">{e(s["date"])}, {e(s["year"])}</span>
           </a>''' for s in flyers)
 
 upcoming = "".join(f'''
-        <article class="up reveal" data-date="{e(u["dateISO"])}">
-          <a class="up-flyer" href="images/flyers/{e(u["flyer"])}" target="_blank" rel="noopener"><img src="images/flyers/{e(u["flyer"])}" alt="Flyer: {e(u["title"])}"></a>
-          <div class="up-info">
-            <p class="kicker">Next show</p>
-            <p class="up-date">{e(u["date"])}</p>
-            <h3 class="up-title">{e(u["title"])}</h3>
-            <p class="up-venue">{e(u["venue"])}</p>
-            {ext(u["link"], "Details on Resident Advisor", "btn")}
-          </div>
-        </article>''' for u in d["upcoming"])
+      <article class="card yellow up" data-date="{e(u["dateISO"])}">
+        <a class="up-flyer" href="images/flyers/{e(u["flyer"])}" target="_blank" rel="noopener"><img src="images/flyers/{e(u["flyer"])}" alt="Flyer: {e(u["title"])}"></a>
+        <div>
+          <p class="meta">Next show · {e(u["date"])}</p>
+          <h3 class="up-title">{e(u["title"])}</h3>
+          <p class="up-venue">{e(u["venue"])}</p>
+          <a class="btn" href="{e(u["link"])}" target="_blank" rel="noopener">Details on RA &#8599;</a>
+        </div>
+      </article>''' for u in d["upcoming"])
+
+latest = d["releases"][0]
+latest_url = latest["links"][0]["url"]
+latest_date = latest["meta"].split("·")[-1].strip()
+
+ticker_words = ["Acid", "Deep House", "Disco", "Techno", "House Music Fridays", "San Diego"]
+ticker = "".join(f'<span>{w}</span><i>&#10022;</i>' for w in ticker_words) * 3
 
 DESC = "DJ and producer based in San Diego, blending deep, soulful house with acid. Resident at House Music Fridays, Air Conditioned Lounge."
 
@@ -93,131 +124,116 @@ page = f'''<!DOCTYPE html>
   <meta property="og:url" content="https://ericleonardis.github.io/music/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0f0e0c">
+  <meta name="theme-color" content="#fefdf7">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  
-  <header class="nav">
-    <a class="nav-mark" href="#top">Eric Leonardis</a>
-    <nav>
-      <a href="#residency">Residency</a>
-      <a href="#releases">Releases</a>
-      <a href="#mixes">Mixes</a>
-      <a href="#shows">Shows</a>
-      <a href="https://ericleonardis.github.io/">Science</a>
-    </nav>
+
+  <header class="top">
+    <nav class="top-l"><a href="#releases">Releases</a><a href="#mixes">Mixes</a><a href="#shows">Shows</a></nav>
+    <a class="top-logo" href="#home"><img src="images/brand/logo.png" alt="Dr. Eric Leonardis"></a>
+    <nav class="top-r"><a href="#residency">Residency</a><a href="#contact">Contact</a><a href="https://ericleonardis.github.io/">Science</a></nav>
   </header>
 
-  <main id="top">
+  <main id="home">
 
     <section class="hero">
-      <div class="hero-text">
-        <p class="kicker">DJ and producer, San Diego</p>
-        <h1 class="hero-name">Eric Leonardis</h1>
-        <p class="hero-line">Deep, soulful house with mind bending acid energy.</p>
+      <div class="card lavender hero-card">
+        <img class="hero-logo" src="images/brand/logo.png" alt="Dr. Eric Leonardis">
+        <p class="hero-line">Deep, soulful house with mind bending acid energy. Resident DJ at House Music Fridays, San Diego.</p>
+        <a class="new-pill" href="{e(latest_url)}" target="_blank" rel="noopener">
+          <img src="images/covers/{e(latest["cover"])}.jpg" alt="">
+          <span><span class="meta">New · {e(latest_date)}</span><b>{e(latest["title"])}</b></span>
+          <span class="pill-arr">&#8599;</span>
+        </a>
+        {icon_row()}
       </div>
-      <figure class="hero-photo">
+      <figure class="card hero-photo">
         <img src="images/eric-dj.jpg" alt="Eric Leonardis behind the decks on a rooftop in San Diego">
       </figure>
     </section>
 
-    <ul class="profiles">
-      {"".join(f"<li>{ext(u, e(n))}</li>" for n, u in profiles)}
-    </ul>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track">{ticker}{ticker}</div></div>
 
-    <section class="block about">
-      <p class="label">About</p>
-      <p class="statement reveal">DJ and producer based in San Diego, blending deep, soulful house with mind bending acid energy. He is a resident DJ at House Music Fridays at the Air Conditioned Lounge and has supported artists including Mark E Quark, Miles Maeda, Mimi Raza, Duke Shin, Aaron Paar, and DJ Ala.</p>
-      <p class="sub reveal">His releases are out on House Salad Music, Piston Recordings, Cool Contest Records, Calls and Puts Records, and reflectionsFM. He has played AC Lounge, OfficeBarSD, Songbird Speakeasy, Catch One / Union Nightclub, Heartbeat, The Brass Rail, and warehouse parties across SoCal.</p>
+    <section class="about">
+      <div class="card pink about-card">
+        <p>DJ and producer based in San Diego, blending deep, soulful house with mind bending acid energy. He is a resident DJ at House Music Fridays at the Air Conditioned Lounge and has supported artists including Mark E Quark, Miles Maeda, Mimi Raza, Duke Shin, Aaron Paar, and DJ Ala.</p>
+        <p class="about-sub">His releases are out on House Salad Music, Piston Recordings, Cool Contest Records, Calls and Puts Records, and reflectionsFM. He has played AC Lounge, OfficeBarSD, Songbird Speakeasy, Catch One / Union Nightclub, Heartbeat, The Brass Rail, and warehouse parties across SoCal.</p>
+      </div>
+      <blockquote class="card yellow quote">
+        <p>&ldquo;Eric Leonardis is like a Bond villain in the house music scene.&rdquo;</p>
+        <cite>Bobby Lava</cite>
+      </blockquote>
     </section>
 
-    <section class="block residency" id="residency">
-      <p class="label">Residency</p>
-      <div class="res reveal">
-        <figure class="res-photo"><img src="images/eric-hmf.jpg" alt="Eric Leonardis at House Music Fridays" loading="lazy"></figure>
-        <div class="res-info">
-          <p class="kicker">Every Friday, North Park, San Diego</p>
-          <h2 class="display">House Music Fridays</h2>
-          <p class="res-venue">Resident DJ at Air Conditioned Lounge</p>
+    <section class="sec" id="residency">
+      <div class="sec-head"><h2>Residency</h2><span class="meta">Every Friday · North Park</span></div>
+      <div class="res">
+        <figure class="card res-photo"><img src="images/eric-hmf.jpg" alt="Eric Leonardis at House Music Fridays" loading="lazy"></figure>
+        <div class="card cream res-info">
+          <img class="res-logo" src="images/brand/hmf-logo.png" alt="House Music Fridays">
+          <p class="meta">Resident DJ · Air Conditioned Lounge, San Diego</p>
           <p>Eric is a resident at House Music Fridays, San Diego&#39;s weekly home for house music since 2015, hosted by founder Matthew Brian at Air Conditioned Lounge on 30th Street in North Park. The night has brought guests like Stacy Kidd, DJ Heather, Jesse Saunders, Gene Hunt, and Colette.</p>
-          {ext("https://hmfsd.github.io/", "House Music Fridays website", "btn")}
+          <a class="btn" href="{HMF}" target="_blank" rel="noopener">House Music Fridays website &#8599;</a>
         </div>
       </div>
     </section>
 
-    <section class="block" id="releases">
-      <p class="label">Releases</p>
-      <div class="rel-grid">{"".join(release_card(r) for r in d["releases"])}
+    <section class="sec" id="releases">
+      <div class="sec-head"><h2>Releases</h2><span class="meta">{len(d["releases"])} releases</span></div>
+      <div class="crate">{"".join(release_card(r) for r in d["releases"])}
       </div>
     </section>
 
-    <section class="block" id="mixes">
-      <p class="label">Mixes</p>
-      <div class="mix reveal">
-        <iframe title="Eric Leonardis mixes on SoundCloud" height="420" scrolling="no" frameborder="no" allow="autoplay" loading="lazy"
-          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23ede6da&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true"></iframe>
+    <section class="sec" id="mixes">
+      <div class="sec-head"><h2>Mixes</h2><a class="meta" href="https://soundcloud.com/eric-leonardis/sets/mixes" target="_blank" rel="noopener">All on SoundCloud &#8599;</a></div>
+      <div class="card lavender mix">
+        <iframe title="Eric Leonardis mixes on SoundCloud" height="400" scrolling="no" frameborder="no" allow="autoplay" loading="lazy"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23c294df&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true"></iframe>
       </div>
     </section>
 
-    <section class="block" id="shows">
-      <p class="label">Shows</p>
+    <section class="sec" id="shows">
+      <div class="sec-head"><h2>Shows</h2><a class="meta" href="https://ra.co/dj/ericleonardis/past-events" target="_blank" rel="noopener">All on RA &#8599;</a></div>
       <div id="upcoming">{upcoming}
       </div>
-      <div class="strip-wrap reveal">
-        <p class="kicker">Flyers</p>
-        <div class="strip">{strip}
-        </div>
+      <div class="strip">{strip}
       </div>
-      <div class="archive">{archive}
+      <div class="card cream archive">{archive}
       </div>
-      <p class="note">More event pages on {ext("https://ra.co/dj/ericleonardis/past-events", "Resident Advisor")}</p>
+    </section>
+
+    <section class="sec" id="contact">
+      <div class="card pink contact">
+        <h2>Get in touch</h2>
+        <p>Booking and inquiries, San Diego and Los Angeles.</p>
+        <a class="mail" href="mailto:leonardiseric@gmail.com">leonardiseric@gmail.com</a>
+        {icon_row("center")}
+      </div>
     </section>
 
   </main>
 
   <footer class="foot">
-    <p class="label">Contact</p>
-    <a class="foot-mail" href="mailto:leonardiseric@gmail.com">leonardiseric@gmail.com</a>
-    <div class="foot-row">
-      <span>Eric Leonardis, San Diego</span>
-      {ext("https://ericleonardis.github.io/", "Science")}
-    </div>
+    <span>Eric Leonardis · San Diego</span>
+    <a href="https://ericleonardis.github.io/">Science site &#8599;</a>
   </footer>
 
   <script>
     // Hide upcoming shows after their date; hide the block if none are left.
     (function () {{
-      var today = new Date(); today.setHours(0, 0, 0, 0);
-      var left = 0;
+      var today = new Date(); today.setHours(0, 0, 0, 0); var left = 0;
       document.querySelectorAll('.up').forEach(function (el) {{
         if (new Date(el.dataset.date + 'T23:59:59') < today) el.remove(); else left++;
       }});
       if (!left) document.getElementById('upcoming').remove();
-    }})();
-    // Fade sections in as they scroll into view.
-    (function () {{
-      var els = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {{
-        els.forEach(function (el) {{ el.classList.add('in'); }}); return;
-      }}
-      var io = new IntersectionObserver(function (entries) {{
-        entries.forEach(function (en) {{ if (en.isIntersecting) {{ en.target.classList.add('in'); io.unobserve(en.target); }} }});
-      }}, {{ rootMargin: '0px 0px -8% 0px' }});
-      els.forEach(function (el) {{ io.observe(el); }});
-    }})();
-    // Nav gets a backdrop once you scroll.
-    (function () {{
-      var nav = document.querySelector('.nav');
-      var f = function () {{ nav.classList.toggle('scrolled', scrollY > 40); }};
-      f(); addEventListener('scroll', f, {{ passive: true }});
     }})();
   </script>
 </body>
