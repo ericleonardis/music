@@ -26,7 +26,7 @@ def release_card(r):
     return f'''
         <article class="rel reveal">
           <div class="rel-cover"><img src="images/covers/{e(r["cover"])}.jpg" alt="{e(r["title"])} cover art" loading="lazy"></div>
-          <p class="mono rel-meta">{e(r["meta"])}</p>
+          <p class="rel-meta">{e(r["meta"])}</p>
           <h3 class="rel-title">{e(r["title"])}</h3>
           {desc}
           <ul class="rel-links">{links}</ul>
@@ -40,7 +40,7 @@ def show_row(s):
     venue = f'<span class="row-venue">{e(s["venue"])}</span>' if s["venue"] else ""
     return f'''
             <li class="row">
-              <span class="mono row-date">{e(s["date"])}</span>
+              <span class="row-date">{e(s["date"])}</span>
               <span class="row-main"><span class="row-title">{title}</span>{venue}</span>
               <span class="row-ra">{ra}</span>
               {flyer}
@@ -70,10 +70,10 @@ upcoming = "".join(f'''
         <article class="up reveal" data-date="{e(u["dateISO"])}">
           <a class="up-flyer" href="images/flyers/{e(u["flyer"])}" target="_blank" rel="noopener"><img src="images/flyers/{e(u["flyer"])}" alt="Flyer: {e(u["title"])}"></a>
           <div class="up-info">
-            <p class="mono kicker accent">Next up</p>
+            <p class="kicker">Next show</p>
             <p class="up-date">{e(u["date"])}</p>
             <h3 class="up-title">{e(u["title"])}</h3>
-            <p class="mono up-venue">{e(u["venue"])}</p>
+            <p class="up-venue">{e(u["venue"])}</p>
             {ext(u["link"], "Details on Resident Advisor", "btn")}
           </div>
         </article>''' for u in d["upcoming"])
@@ -100,12 +100,11 @@ page = f'''<!DOCTYPE html>
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-
+  
   <header class="nav">
     <a class="nav-mark" href="#top">Eric Leonardis</a>
     <nav>
@@ -121,8 +120,8 @@ page = f'''<!DOCTYPE html>
 
     <section class="hero">
       <div class="hero-text">
-        <p class="mono kicker">DJ &nbsp;/&nbsp; Producer &nbsp;/&nbsp; San Diego</p>
-        <h1 class="hero-name">Eric<br><em>Leonardis</em></h1>
+        <p class="kicker">DJ and producer, San Diego</p>
+        <h1 class="hero-name">Eric Leonardis</h1>
         <p class="hero-line">Deep, soulful house with mind bending acid energy.</p>
       </div>
       <figure class="hero-photo">
@@ -130,24 +129,24 @@ page = f'''<!DOCTYPE html>
       </figure>
     </section>
 
-    <ul class="profiles mono">
+    <ul class="profiles">
       {"".join(f"<li>{ext(u, e(n))}</li>" for n, u in profiles)}
     </ul>
 
     <section class="block about">
-      <p class="mono label"><span>01</span>About</p>
+      <p class="label">About</p>
       <p class="statement reveal">DJ and producer based in San Diego, blending deep, soulful house with mind bending acid energy. He is a resident DJ at House Music Fridays at the Air Conditioned Lounge and has supported artists including Mark E Quark, Miles Maeda, Mimi Raza, Duke Shin, Aaron Paar, and DJ Ala.</p>
       <p class="sub reveal">His releases are out on House Salad Music, Piston Recordings, Cool Contest Records, Calls and Puts Records, and reflectionsFM. He has played AC Lounge, OfficeBarSD, Songbird Speakeasy, Catch One / Union Nightclub, Heartbeat, The Brass Rail, and warehouse parties across SoCal.</p>
     </section>
 
     <section class="block residency" id="residency">
-      <p class="mono label"><span>02</span>Residency</p>
+      <p class="label">Residency</p>
       <div class="res reveal">
         <figure class="res-photo"><img src="images/eric-hmf.jpg" alt="Eric Leonardis at House Music Fridays" loading="lazy"></figure>
         <div class="res-info">
-          <p class="mono kicker accent">Every Friday &nbsp;/&nbsp; North Park, San Diego</p>
+          <p class="kicker">Every Friday, North Park, San Diego</p>
           <h2 class="display">House Music Fridays</h2>
-          <p class="mono res-venue">Resident DJ &nbsp;/&nbsp; Air Conditioned Lounge</p>
+          <p class="res-venue">Resident DJ at Air Conditioned Lounge</p>
           <p>Eric is a resident at House Music Fridays, San Diego&#39;s weekly home for house music since 2015, hosted by founder Matthew Brian at Air Conditioned Lounge on 30th Street in North Park. The night has brought guests like Stacy Kidd, DJ Heather, Jesse Saunders, Gene Hunt, and Colette.</p>
           {ext("https://hmfsd.github.io/", "House Music Fridays website", "btn")}
         </div>
@@ -155,39 +154,39 @@ page = f'''<!DOCTYPE html>
     </section>
 
     <section class="block" id="releases">
-      <p class="mono label"><span>03</span>Releases</p>
+      <p class="label">Releases</p>
       <div class="rel-grid">{"".join(release_card(r) for r in d["releases"])}
       </div>
     </section>
 
     <section class="block" id="mixes">
-      <p class="mono label"><span>04</span>Mixes</p>
+      <p class="label">Mixes</p>
       <div class="mix reveal">
         <iframe title="Eric Leonardis mixes on SoundCloud" height="420" scrolling="no" frameborder="no" allow="autoplay" loading="lazy"
-          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23d39a5b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true"></iframe>
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/eric-leonardis/sets/mixes&color=%23ede6da&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true"></iframe>
       </div>
     </section>
 
     <section class="block" id="shows">
-      <p class="mono label"><span>05</span>Shows</p>
+      <p class="label">Shows</p>
       <div id="upcoming">{upcoming}
       </div>
       <div class="strip-wrap reveal">
-        <p class="mono kicker">Flyers</p>
+        <p class="kicker">Flyers</p>
         <div class="strip">{strip}
         </div>
       </div>
       <div class="archive">{archive}
       </div>
-      <p class="mono note">More event pages on {ext("https://ra.co/dj/ericleonardis/past-events", "Resident Advisor")}</p>
+      <p class="note">More event pages on {ext("https://ra.co/dj/ericleonardis/past-events", "Resident Advisor")}</p>
     </section>
 
   </main>
 
   <footer class="foot">
-    <p class="mono label"><span>06</span>Contact</p>
+    <p class="label">Contact</p>
     <a class="foot-mail" href="mailto:leonardiseric@gmail.com">leonardiseric@gmail.com</a>
-    <div class="foot-row mono">
+    <div class="foot-row">
       <span>Eric Leonardis, San Diego</span>
       {ext("https://ericleonardis.github.io/", "Science")}
     </div>
