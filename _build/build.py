@@ -106,7 +106,7 @@ latest = d["releases"][0]
 latest_url = latest["links"][0]["url"]
 latest_date = latest["meta"].split("·")[-1].strip()
 
-ticker_words = ["Acid", "Deep House", "Disco", "Techno", "House Music Fridays", "San Diego"]
+ticker_words = ["Acid", "Deep House", "Disco", "House Music Fridays", "San Diego"]
 ticker = "".join(f'<span>{w}</span><i>&#10022;</i>' for w in ticker_words) * 3
 
 DESC = "DJ and producer based in San Diego, blending deep, soulful house with acid. Resident at House Music Fridays, Air Conditioned Lounge."
