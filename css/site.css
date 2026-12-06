@@ -127,7 +127,8 @@ main { max-width: calc(var(--max) + 2 * var(--pad)); margin: 0 auto; padding: 0 
 
 /* Releases (crate) */
 .crate { display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px 20px; }
-.rel-cover { background: #fff; border: var(--b); border-radius: 10px; box-shadow: 4px 4px 0 var(--ink); padding: 8px; margin-bottom: 12px; }
+.rel-cover { display: block; transition: transform 0.15s, box-shadow 0.15s; background: #fff; border: var(--b); border-radius: 10px; box-shadow: 4px 4px 0 var(--ink); padding: 8px; margin-bottom: 12px; }
+.rel-cover:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
 .rel-cover img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; }
 .rel-title { font-weight: 700; font-size: 14px; line-height: 1.25; text-transform: uppercase; }
 .rel-label { font-size: 13px; color: var(--muted); margin-top: 2px; }

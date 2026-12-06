@@ -44,13 +44,14 @@ def icon_row(cls=""):
 
 def release_card(r):
     links = "".join(icon_btn(l["name"], l["url"], "ico sm") for l in r["links"])
+    main = next((l for l in r["links"] if l["name"] == "Bandcamp"), r["links"][0])
     parts = [p.strip() for p in r["meta"].split("·")]
     label, date = parts[0], parts[-1]
     cat = " · ".join(parts[1:-1])
     desc = f'<p class="rel-desc">{e(r["desc"])}</p>' if r["desc"] else ""
     return f'''
         <article class="rel">
-          <div class="rel-cover"><img src="images/covers/{e(r["cover"])}.jpg" alt="{e(r["title"])} cover art" loading="lazy"></div>
+          <a class="rel-cover" href="{e(main["url"])}" target="_blank" rel="noopener" title="{e(r["title"])} on {e(main["name"])}"><img src="images/covers/{e(r["cover"])}.jpg" alt="{e(r["title"])} cover art" loading="lazy"></a>
           <h3 class="rel-title">{e(r["title"])}</h3>
           <p class="rel-label">{e(label)}</p>
           <p class="meta">{e(" · ".join(x for x in [cat, date] if x))}</p>
