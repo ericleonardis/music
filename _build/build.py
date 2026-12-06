@@ -211,9 +211,8 @@ page = f'''<!DOCTYPE html>
       </div>
       <div class="strip">{strip}
       </div>
-      <div class="card cream archive">{archive}
-      </div>
     </section>
+
 
     <section class="sec" id="contact">
       <div class="card pink contact">
@@ -221,6 +220,12 @@ page = f'''<!DOCTYPE html>
         <p>Booking and inquiries, San Diego and Los Angeles.</p>
         <a class="mail" href="mailto:leonardiseric@gmail.com">leonardiseric@gmail.com</a>
         {icon_row("center")}
+      </div>
+    </section>
+
+    <section class="sec" id="past-shows">
+      <div class="sec-head"><h2>Past shows</h2><a class="meta" href="https://ra.co/dj/ericleonardis/past-events" target="_blank" rel="noopener">All on RA &#8599;</a></div>
+      <div class="card cream archive">{archive}
       </div>
     </section>
 
