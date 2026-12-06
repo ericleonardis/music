@@ -117,6 +117,7 @@ main { max-width: calc(var(--max) + 2 * var(--pad)); margin: 0 auto; padding: 0 
 .sec { margin-top: clamp(48px, 6vw, 72px); }
 .sec-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 18px; flex-wrap: wrap; }
 .sec-head h2 { font-family: var(--head); font-weight: 400; font-size: clamp(38px, 4.4vw, 56px); line-height: 1; text-transform: uppercase; letter-spacing: 0.01em; }
+.sec-head .meta.big { font-size: clamp(16px, 1.6vw, 21px); color: var(--ink); font-weight: 500; }
 .sec-head a.meta { margin-left: auto; border-bottom: 1px solid currentColor; }
 
 /* Residency */
